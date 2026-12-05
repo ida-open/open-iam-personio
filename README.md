@@ -35,7 +35,7 @@ make help
 make gates
 ```
 
-Die Targets stammen aus der Frappe-HR-Harness-Vorlage; ihre Existenz im Personio-Repository ist noch zu prüfen.
+Die Targets sind im Repository vorhanden; ihre Existenz im Personio-Repository ist noch zu prüfen.
 Ein produktiver Personalabruf, eine veröffentlichte Adapterbibliothek und eine nachgewiesene
 Kompatibilitätsmatrix stehen noch aus. Lokale Testdoubles und separate Live-Tests sind Teil des geplanten Lieferumfangs.
 
