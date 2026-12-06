@@ -39,7 +39,7 @@ werden.
 
 Externe Bezugsgrundlagen (Versionsstände vor Freigabe festzulegen):
 
-- Open IAM: <https://github.com/pt9912/open-iam> — öffentlicher Quellvertrag und Anforderungen an führende Quellen.
+- Open IAM: <https://github.com/ida-open/open-iam> — öffentlicher Quellvertrag und Anforderungen an führende Quellen.
 - Personio Developer Hub: <https://developer.personio.de/>.
 - Employee API: <https://developer.personio.de/v1.0/reference/get_company-employees>.
 

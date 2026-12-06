@@ -277,7 +277,7 @@ Kernframeworks abzugleichen. Keine Personalwerte oder Geheimnisse in Attributen;
 
 Quellen:
 
-- <https://github.com/pt9912/open-iam/blob/main/spec/specification.md>
+- <https://github.com/ida-open/open-iam/blob/main/spec/specification.md>
 - <https://developer.personio.de/v1.0/reference/get_company-employees>
 - <https://developer.personio.de/v1.0/reference/get_company-employees-attributes>
 - <https://developer.personio.de/v1.0/docs/getting-started-with-the-personio-api>
